@@ -1,0 +1,10 @@
+{
+  "name": "bob-dunbar",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bob Dunbar — heavy metal songwriter, producer & engineer. Portfolio site.",
+  "scripts": {
+    "dev": "npx --yes serve .",
+    "start": "npx --yes serve ."
+  }
+}
