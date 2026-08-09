@@ -8,17 +8,30 @@
 <meta name="description" content="Bob Dunbar — heavy metal songwriter, producer and engineer. Four albums, a record in the Heavy Metal Hall of Fame, his own label and publishing, and a career built in Nashville, New York and Muscle Shoals.">
 <meta name="theme-color" content="#0A0A0B">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://bobdunbarmusic.com/">
+
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://bobdunbarmusic.com/">
+<meta property="og:site_name" content="Bob Dunbar">
 <meta property="og:title" content="Bob Dunbar — Heavy Metal Songwriter · Producer · Engineer">
 <meta property="og:description" content="Four albums. A record in the Heavy Metal Hall of Fame. A career built in real studios, not on a bar stage.">
-<meta property="og:image" content="images/arena.jpg">
+<meta property="og:image" content="https://bobdunbarmusic.com/images/arena.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="1067">
+<meta property="og:image:alt" content="An arena bathed in red light during a heavy metal show">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Bob Dunbar — Heavy Metal Songwriter · Producer · Engineer">
+<meta name="twitter:description" content="Four albums. A record in the Heavy Metal Hall of Fame. A career built in real studios, not on a bar stage.">
+<meta name="twitter:image" content="https://bobdunbarmusic.com/images/arena.jpg">
+
 <link rel="preload" href="fonts/anton-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/archivo-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
 </head>
 <body>
 
-<a class="skip" href="#records">Skip to content</a>
+<a class="skip" href="#main">Skip to content</a>
 <div class="scroll-progress" aria-hidden="true"><span data-progress></span></div>
 
 <!-- ============================================================ NAV -->
@@ -39,92 +52,137 @@
       <button class="burger" id="navToggle" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu"><span></span><span></span></button>
     </div>
   </div>
-  <div class="mobile-menu" id="mobileMenu">
-    <div class="mobile-menu-in">
+  <div class="mobile-menu" id="mobileMenu" inert>
+    <nav class="mobile-menu-in" aria-label="Primary, mobile">
       <a href="#records">Records</a>
       <a href="#studio">Studio</a>
       <a href="#songwriting">Songwriting</a>
       <a href="#about">About</a>
       <a class="btn btn-ember" href="#contact">Work with me</a>
-    </div>
+    </nav>
   </div>
 </header>
 
-<main id="top">
+<main id="main">
 
   <!-- ============================================================ HERO -->
-  <section class="hero" id="hero">
+  <section class="hero" id="top" aria-labelledby="heroTitle">
     <canvas class="hero-canvas" id="forge" aria-hidden="true"></canvas>
     <div class="hero-glow" aria-hidden="true"></div>
     <div class="wrap hero-in">
-      <p class="hero-eyebrow" data-a>Songwriter <span>·</span> Producer <span>·</span> Engineer</p>
-      <h1 class="hero-title" data-a>Bob<br>Dunbar</h1>
-      <p class="hero-sub" data-a>Heavy metal songwriter and producer. Four albums deep, one record in the <strong>Heavy Metal Hall of Fame</strong>, my own label and publishing — and a résumé built in Nashville, New York and Muscle Shoals. Not on a bar stage.</p>
+      <h1 class="hero-title" id="heroTitle" data-a>Bob<br>Dunbar</h1>
+      <p class="hero-credit" data-a>Songwriter <span aria-hidden="true">·</span> Producer <span aria-hidden="true">·</span> Engineer</p>
+      <p class="hero-sub" data-a>Heavy metal, four albums deep. One record in the <strong>Heavy Metal Hall of Fame</strong>, my own label and publishing, and a résumé built in Nashville, New York and Muscle Shoals. Not on a bar stage.</p>
       <div class="hero-cta" data-a>
         <a class="btn btn-ember btn-lg" href="#records">Hear the records</a>
         <a class="btn btn-outline btn-lg" href="#contact">Work with me <span class="arr" aria-hidden="true">→</span></a>
       </div>
     </div>
-    <div class="hero-scroll" aria-hidden="true"><span>Scroll</span></div>
+    <p class="hero-scroll" aria-hidden="true"><span>Scroll</span></p>
   </section>
 
   <!-- ============================================================ MARQUEE -->
   <section class="marquee" aria-label="Career highlights">
     <div class="marquee-track">
-      <div class="marquee-set">
-        <span>Nashville</span><b>◆</b><span>New York</span><b>◆</b><span>Muscle Shoals</span><b>◆</b><span>Washington DC</span><b>◆</b><span>Record Label</span><b>◆</b><span>Music Publishing</span><b>◆</b><span>Heavy Metal Hall of Fame</span><b>◆</b>
-      </div>
-      <div class="marquee-set" aria-hidden="true">
-        <span>Nashville</span><b>◆</b><span>New York</span><b>◆</b><span>Muscle Shoals</span><b>◆</b><span>Washington DC</span><b>◆</b><span>Record Label</span><b>◆</b><span>Music Publishing</span><b>◆</b><span>Heavy Metal Hall of Fame</span><b>◆</b>
-      </div>
+      <ul class="marquee-set">
+        <li>Nashville</li><li>New York</li><li>Muscle Shoals</li><li>Washington DC</li><li>Record Label</li><li>Music Publishing</li><li>Heavy Metal Hall of Fame</li>
+      </ul>
+      <ul class="marquee-set" aria-hidden="true">
+        <li>Nashville</li><li>New York</li><li>Muscle Shoals</li><li>Washington DC</li><li>Record Label</li><li>Music Publishing</li><li>Heavy Metal Hall of Fame</li>
+      </ul>
     </div>
   </section>
 
   <!-- ============================================================ STATS -->
-  <section class="sec stats" data-reveal>
+  <section class="sec stats" aria-label="By the numbers" data-reveal>
     <div class="wrap stats-in">
-      <div class="stat" data-a><b class="stat-num" data-count="4">0</b><span class="stat-label">Studio albums</span></div>
-      <div class="stat" data-a><b class="stat-num" data-count="1">0</b><span class="stat-label">Record in the Metal Hall of Fame</span></div>
-      <div class="stat" data-a><b class="stat-num" data-count="4">0</b><span class="stat-label">Legendary studios worked</span></div>
-      <div class="stat" data-a><b class="stat-num stat-inf">2</b><span class="stat-label">Label &amp; publishing companies</span></div>
+      <div class="stat" data-a><b class="stat-num" data-count="4">4</b><span class="stat-label">Studio albums</span></div>
+      <div class="stat stat-hero" data-a><b class="stat-num" data-count="1">1</b><span class="stat-label">Record in the Metal Hall of Fame</span></div>
+      <div class="stat" data-a><b class="stat-num" data-count="4">4</b><span class="stat-label">Legendary studios worked</span></div>
+      <div class="stat" data-a><b class="stat-num" data-count="2">2</b><span class="stat-label">Label &amp; publishing companies</span></div>
     </div>
   </section>
 
   <!-- ============================================================ RECORDS -->
-  <section class="sec records" id="records" data-reveal>
+  <!--
+    ▸ TO ADD MUSIC: drop MP3s in /audio, then add rows to the matching <ol class="tracklist">:
+        <li data-src="audio/your-file.mp3" data-len="3:41">Track title</li>
+      The player wires itself up automatically. An empty list shows an honest
+      "no audio yet" state, so it is always safe to ship as-is.
+  -->
+  <section class="sec records" id="records" aria-labelledby="recordsTitle" data-reveal>
     <div class="wrap">
       <header class="sec-head sec-head-split">
-        <div><p class="eyebrow" data-a>The Discography</p><h2 class="sec-title" data-a>Four records,<br>front to back.</h2></div>
-        <p class="sec-lead" data-a>Written, played and — more often than not — engineered and produced by me. Titles and artwork drop in here; the catalogue speaks for itself.</p>
+        <h2 class="sec-title" id="recordsTitle" data-a>Four records,<br>front to back.</h2>
+        <p class="sec-lead" data-a>Written, played and, more often than not, engineered and produced by me. Pick a record to see what is on it.</p>
       </header>
-      <div class="disc-grid">
-        <article class="disc" data-a data-tilt><div class="disc-art art-1"><span class="disc-rn">I</span></div><div class="disc-meta"><h3>Record I</h3><span class="disc-role">Written · Produced</span></div></article>
-        <article class="disc" data-a data-tilt><div class="disc-art art-2"><span class="disc-rn">II</span></div><div class="disc-meta"><h3>Record II</h3><span class="disc-role">Written · Engineered</span></div></article>
-        <article class="disc" data-a data-tilt><div class="disc-art art-3"><span class="disc-rn">III</span><span class="disc-flag">Hall of Fame</span></div><div class="disc-meta"><h3>Record III</h3><span class="disc-role">Engineered</span></div></article>
-        <article class="disc" data-a data-tilt><div class="disc-art art-4"><span class="disc-rn">IV</span></div><div class="disc-meta"><h3>Record IV</h3><span class="disc-role">Written · Produced</span></div></article>
+
+      <div class="disc-grid" role="tablist" aria-label="Discography">
+        <button class="disc" type="button" role="tab" id="tab-1" aria-controls="rec-1" aria-selected="true" tabindex="0" data-a data-tilt>
+          <span class="disc-art art-1"><span class="disc-rn">I</span><span class="disc-cue" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></span>
+          <span class="disc-meta"><span class="disc-name">Record I</span><span class="disc-role">Written · Produced</span></span>
+        </button>
+        <button class="disc" type="button" role="tab" id="tab-2" aria-controls="rec-2" aria-selected="false" tabindex="-1" data-a data-tilt>
+          <span class="disc-art art-2"><span class="disc-rn">II</span><span class="disc-cue" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></span>
+          <span class="disc-meta"><span class="disc-name">Record II</span><span class="disc-role">Written · Engineered</span></span>
+        </button>
+        <button class="disc" type="button" role="tab" id="tab-3" aria-controls="rec-3" aria-selected="false" tabindex="-1" data-a data-tilt>
+          <span class="disc-art art-3"><span class="disc-rn">III</span><span class="disc-flag">Hall of Fame</span><span class="disc-cue" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></span>
+          <span class="disc-meta"><span class="disc-name">Record III</span><span class="disc-role">Engineered</span></span>
+        </button>
+        <button class="disc" type="button" role="tab" id="tab-4" aria-controls="rec-4" aria-selected="false" tabindex="-1" data-a data-tilt>
+          <span class="disc-art art-4"><span class="disc-rn">IV</span><span class="disc-cue" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></span>
+          <span class="disc-meta"><span class="disc-name">Record IV</span><span class="disc-role">Written · Produced</span></span>
+        </button>
+      </div>
+
+      <div class="deck" data-a>
+        <div class="deck-panel" id="rec-1" role="tabpanel" aria-labelledby="tab-1" tabindex="0">
+          <h3 class="deck-title">Record I</h3>
+          <p class="deck-note">Written and produced by Bob Dunbar.</p>
+          <ol class="tracklist" data-record="Record I"></ol>
+        </div>
+        <div class="deck-panel" id="rec-2" role="tabpanel" aria-labelledby="tab-2" tabindex="0" hidden>
+          <h3 class="deck-title">Record II</h3>
+          <p class="deck-note">Written and engineered by Bob Dunbar.</p>
+          <ol class="tracklist" data-record="Record II"></ol>
+        </div>
+        <div class="deck-panel" id="rec-3" role="tabpanel" aria-labelledby="tab-3" tabindex="0" hidden>
+          <h3 class="deck-title">Record III</h3>
+          <p class="deck-note">Engineered by Bob Dunbar. This is the record enshrined in the Heavy Metal Hall of Fame.</p>
+          <ol class="tracklist" data-record="Record III"></ol>
+        </div>
+        <div class="deck-panel" id="rec-4" role="tabpanel" aria-labelledby="tab-4" tabindex="0" hidden>
+          <h3 class="deck-title">Record IV</h3>
+          <p class="deck-note">Written and produced by Bob Dunbar.</p>
+          <ol class="tracklist" data-record="Record IV"></ol>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- ============================================================ HALL OF FAME -->
-  <section class="band" data-reveal>
+  <section class="band" aria-labelledby="bandTitle" data-reveal>
     <div class="band-bg" aria-hidden="true"></div>
     <div class="band-veil" aria-hidden="true"></div>
     <div class="wrap band-in">
-      <p class="eyebrow band-eyebrow" data-a>Enshrined</p>
-      <h2 class="band-title" data-a>A record I engineered lives in the <em>Heavy Metal Hall of Fame</em>.</h2>
+      <h2 class="band-title" id="bandTitle" data-a>A record I engineered lives in the <em>Heavy Metal Hall of Fame</em>.</h2>
       <p class="band-sub" data-a>Not many engineers can say that. Fewer still built the rooms it was tracked in.</p>
     </div>
   </section>
 
   <!-- ============================================================ STUDIO -->
-  <section class="sec studio" id="studio" data-reveal>
+  <section class="sec studio" id="studio" aria-labelledby="studioTitle" data-reveal>
     <div class="wrap split-in">
-      <figure class="split-img" data-a><img src="images/studio.jpg" alt="A professional recording studio: large mixing console flanked by a wall of Les Paul guitars and racks of outboard gear" loading="lazy"></figure>
+      <figure class="split-img" data-a>
+        <picture>
+          <source type="image/webp" srcset="images/studio-900.webp 900w, images/studio.webp 1600w" sizes="(min-width:880px) 46vw, 92vw">
+          <img src="images/studio.jpg" width="1600" height="1067" alt="A professional recording studio: large mixing console flanked by a wall of Les Paul guitars and racks of outboard gear" loading="lazy" decoding="async">
+        </picture>
+      </figure>
       <div class="split-copy">
-        <p class="eyebrow" data-a>Behind the glass</p>
-        <h2 class="sec-title" data-a>Engineer.<br>Producer.<br>Label owner.</h2>
-        <p data-a>I've engineered many records and produced a good number of them, in rooms from Nashville and New York to Muscle Shoals and here in the DC area. I run my own record label and publishing companies — and I just closed the doors on my own recording studio after years of tracking, mixing and finishing records in it.</p>
+        <h2 class="sec-title" id="studioTitle" data-a>Engineer.<br>Producer.<br>Label owner.</h2>
+        <p data-a>I've engineered many records and produced a good number of them, in rooms from Nashville and New York to Muscle Shoals and here in the DC area. I run my own record label and publishing companies, and I just closed the doors on my own recording studio after years of tracking, mixing and finishing records in it.</p>
         <ul class="spec-list" data-a>
           <li><span class="spec-k">Rooms</span><span class="spec-v">Nashville · New York · Muscle Shoals · Washington DC</span></li>
           <li><span class="spec-k">Craft</span><span class="spec-v">Tracking · Engineering · Mixing · Production</span></li>
@@ -136,13 +194,17 @@
   </section>
 
   <!-- ============================================================ SONGWRITING -->
-  <section class="sec songwriting" id="songwriting" data-reveal>
+  <section class="sec songwriting" id="songwriting" aria-labelledby="songTitle" data-reveal>
     <div class="wrap split-in split-rev">
-      <figure class="split-img" data-a><img src="images/songwriting.jpg" alt="A songwriter playing an acoustic guitar in low, moody light" loading="lazy"></figure>
+      <figure class="split-img" data-a>
+        <picture>
+          <source type="image/webp" srcset="images/songwriting-900.webp 900w, images/songwriting.webp 1600w" sizes="(min-width:880px) 46vw, 92vw">
+          <img src="images/songwriting.jpg" width="1600" height="1068" alt="A songwriter playing an acoustic guitar in low, moody light" loading="lazy" decoding="async">
+        </picture>
+      </figure>
       <div class="split-copy">
-        <p class="eyebrow" data-a>The songs</p>
-        <h2 class="sec-title" data-a>Songs that place,<br>and win.</h2>
-        <p data-a>Before any of it gets tracked, it gets written. My songs have finished at the top of contest after contest — including a finalist placement in the <strong>professional division of the Music City Song Festival</strong>, up against writers who do this for a living. Because I do too.</p>
+        <h2 class="sec-title" id="songTitle" data-a>Songs that place,<br>and win.</h2>
+        <p data-a>Before any of it gets tracked, it gets written. My songs have finished at the top of contest after contest, including a finalist placement in the <strong>professional division of the Music City Song Festival</strong>, up against writers who do this for a living. Because I do too.</p>
         <ul class="award-list" data-a>
           <li><span class="award-dot" aria-hidden="true"></span><div><b>Music City Song Festival</b> — Professional division finalist</div></li>
           <li><span class="award-dot" aria-hidden="true"></span><div><b>Multiple song contests</b> — Top placements across categories</div></li>
@@ -154,38 +216,56 @@
   </section>
 
   <!-- ============================================================ ABOUT -->
-  <section class="sec about" id="about" data-reveal>
+  <section class="sec about" id="about" aria-labelledby="aboutTitle" data-reveal>
     <div class="wrap split-in">
-      <figure class="split-img" data-a><img src="images/stage.jpg" alt="A performer on stage silhouetted against stage smoke and red light" loading="lazy"></figure>
+      <figure class="split-img" data-a>
+        <picture>
+          <source type="image/webp" srcset="images/stage-900.webp 900w, images/stage.webp 1600w" sizes="(min-width:880px) 46vw, 92vw">
+          <img src="images/stage.jpg" width="1600" height="1067" alt="A performer on stage silhouetted against stage smoke and red light" loading="lazy" decoding="async">
+        </picture>
+      </figure>
       <div class="split-copy">
-        <p class="eyebrow" data-a>The short version</p>
-        <h2 class="sec-title" data-a>A lifer,<br>not a hobbyist.</h2>
-        <p data-a>I'm not a cover band playing wineries and bars. I've got four albums behind me, a stack of records I've engineered and produced, and friends and collaborators throughout the business — the kind you meet from actually doing the work, in the rooms where it gets done.</p>
+        <h2 class="sec-title" id="aboutTitle" data-a>A lifer,<br>not a hobbyist.</h2>
+        <p data-a>I'm not a cover band playing wineries and bars. I've got four albums behind me, a stack of records I've engineered and produced, and friends and collaborators throughout the business. The kind you meet from actually doing the work, in the rooms where it gets done.</p>
         <p data-a>Songwriter, producer, engineer, label and publishing owner. Four decades of instinct, and a Hall of Fame credit to show for it. If you're serious about a record, so am I.</p>
       </div>
     </div>
   </section>
 
   <!-- ============================================================ CONTACT -->
-  <section class="sec contact" id="contact" data-reveal>
+  <section class="sec contact" id="contact" aria-labelledby="contactTitle" data-reveal>
     <div class="wrap contact-in">
       <div class="contact-copy">
-        <p class="eyebrow" data-a>Start something</p>
-        <h2 class="sec-title" data-a>Work<br>with me.</h2>
+        <h2 class="sec-title" id="contactTitle" data-a>Work<br>with me.</h2>
         <p class="sec-lead" data-a>Production, engineering, songwriting, co-writes, licensing out of my catalogue, or picking a veteran's brain. Tell me what you're building.</p>
         <ul class="contact-list" data-a>
-          <li><span class="cl-k">Email</span><a href="mailto:bob@bobdunbarmusic.com">bob@bobdunbarmusic.com</a></li>
-          <li><span class="cl-k">For</span>Production · Engineering · Songwriting · Licensing</li>
-          <li><span class="cl-k">Based</span>Washington DC area</li>
+          <li><span class="cl-k">Email</span>
+            <span class="cl-v">
+              <a href="mailto:bob@bobdunbarmusic.com">bob@bobdunbarmusic.com</a>
+              <button class="copy" type="button" data-copy="bob@bobdunbarmusic.com">Copy<span class="copy-done" aria-hidden="true">Copied</span></button>
+            </span>
+          </li>
+          <li><span class="cl-k">For</span><span class="cl-v">Production · Engineering · Songwriting · Licensing</span></li>
+          <li><span class="cl-k">Based</span><span class="cl-v">Washington DC area</span></li>
         </ul>
       </div>
+
       <form class="lead-form" id="quoteForm" novalidate data-a>
         <div class="f-row">
-          <label class="field"><span>Name</span><input type="text" name="name" autocomplete="name" placeholder="Your name" required></label>
-          <label class="field"><span>Email</span><input type="email" name="email" autocomplete="email" placeholder="you@email.com" required></label>
+          <div class="field">
+            <label for="f-name">Name</label>
+            <input id="f-name" type="text" name="name" autocomplete="name" placeholder="Your name" aria-describedby="e-name" required>
+            <p class="f-err" id="e-name"></p>
+          </div>
+          <div class="field">
+            <label for="f-email">Email</label>
+            <input id="f-email" type="email" name="email" autocomplete="email" placeholder="you@email.com" aria-describedby="e-email" required>
+            <p class="f-err" id="e-email"></p>
+          </div>
         </div>
-        <label class="field"><span>What do you need?</span>
-          <select name="need">
+        <div class="field">
+          <label for="f-need">What do you need?</label>
+          <select id="f-need" name="need">
             <option>Production</option>
             <option>Engineering / mixing</option>
             <option>Songwriting / co-write</option>
@@ -193,11 +273,14 @@
             <option>Consulting / mentorship</option>
             <option>Something else</option>
           </select>
-        </label>
-        <label class="field"><span>The project</span><textarea name="details" rows="4" placeholder="Artist, genre, where it's at, and what you're after…"></textarea></label>
+        </div>
+        <div class="field">
+          <label for="f-details">The project</label>
+          <textarea id="f-details" name="details" rows="4" placeholder="Artist, genre, where it's at, and what you're after…"></textarea>
+        </div>
         <button class="btn btn-ember btn-block btn-lg" type="submit">Send it over</button>
         <p class="f-status" data-status role="status" aria-live="polite"></p>
-        <p class="f-fine">Opens your email app with the details filled in. Nothing is stored by this site.</p>
+        <p class="f-fine">This opens your email app with the details filled in. Nothing is stored by this site.</p>
       </form>
     </div>
   </section>
@@ -211,14 +294,14 @@
       <p>Heavy metal songwriter, producer and engineer. Four albums, a Hall of Fame credit, and no interest in playing it safe.</p>
     </div>
     <nav class="foot-nav" aria-label="Footer">
-      <h4>Explore</h4>
+      <h2>Explore</h2>
       <a href="#records">Records</a>
       <a href="#studio">Studio</a>
       <a href="#songwriting">Songwriting</a>
       <a href="#about">About</a>
     </nav>
     <div class="foot-nav">
-      <h4>Contact</h4>
+      <h2>Contact</h2>
       <a href="mailto:bob@bobdunbarmusic.com">Email</a>
       <a href="#contact">Work with me</a>
     </div>
@@ -229,7 +312,45 @@
   </div>
 </footer>
 
-<script src="vendor/three.min.js"></script>
-<script src="script.js"></script>
+<!-- ============================================================ PLAYER -->
+<div class="player" id="player" role="region" aria-label="Now playing" hidden>
+  <div class="wrap player-in">
+    <button class="pl-btn pl-play" type="button" id="plToggle" aria-label="Play">
+      <svg class="ico-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+      <svg class="ico-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.4v14H7zm6.6 0H17v14h-3.4z"/></svg>
+    </button>
+    <div class="pl-nav">
+      <button class="pl-btn" type="button" id="plPrev" aria-label="Previous track">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6h2.2v12H6.5zm11 0v12l-8.2-6z"/></svg>
+      </button>
+      <button class="pl-btn" type="button" id="plNext" aria-label="Next track">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.3 6h2.2v12h-2.2zM6.5 6l8.2 6-8.2 6z"/></svg>
+      </button>
+    </div>
+    <p class="pl-meta"><b class="pl-title" id="plTitle">—</b><span class="pl-rec" id="plRec"></span></p>
+    <div class="pl-seek">
+      <input type="range" id="plSeek" min="0" max="1000" value="0" step="1" aria-label="Seek" aria-valuetext="0 seconds">
+    </div>
+    <p class="pl-time"><span id="plNow">0:00</span> <span aria-hidden="true">/</span> <span id="plDur">0:00</span></p>
+    <button class="pl-btn pl-close" type="button" id="plClose" aria-label="Close player">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.4 5 12 10.6 17.6 5 19 6.4 13.4 12 19 17.6 17.6 19 12 13.4 6.4 19 5 17.6 10.6 12 5 6.4z"/></svg>
+    </button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Bob Dunbar",
+  "url": "https://bobdunbarmusic.com/",
+  "email": "mailto:bob@bobdunbarmusic.com",
+  "jobTitle": ["Songwriter", "Record Producer", "Recording Engineer"],
+  "description": "Heavy metal songwriter, producer and engineer. Four albums, a record in the Heavy Metal Hall of Fame, and his own record label and music publishing companies.",
+  "address": { "@type": "PostalAddress", "addressRegion": "Washington DC area", "addressCountry": "US" },
+  "knowsAbout": ["Heavy metal", "Songwriting", "Record production", "Audio engineering", "Mixing", "Music publishing"]
+}
+</script>
+
 </body>
 </html>
